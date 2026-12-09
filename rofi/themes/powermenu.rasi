@@ -1,0 +1,104 @@
+```rasi
+/* ═══════════════════════════════════════════════════════════════════════
+   Retro '82 — Rofi Power Menu
+   ═══════════════════════════════════════════════════════════════════════ */
+
+* {
+    margin: 0;
+    padding: 0;
+    spacing: 0;
+
+    /* Retro '82 palette */
+    bg:         #00172e;
+    bg-alt:     #1d405c;
+    fg:         #f6dcac;
+    orange:     #faa968;
+    teal:       #8cbfb8;
+    teal-dark:  #028391;
+    red:        #ea6962;
+
+    transparent: #00000000;
+
+    font: "JetBrainsMono Nerd Font 18";
+    text-color: @fg;
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   Window
+   ─────────────────────────────────────────────────────────────────────── */
+
+window {
+    width: 35%;
+
+    location: center;
+
+    padding: 0;
+
+    background-color: @transparent;
+    border: 0;
+
+    children: [
+        listview
+    ];
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   Power Options
+   ─────────────────────────────────────────────────────────────────────── */
+
+listview {
+    lines: 1;
+    columns: 4;
+
+    cycle: false;
+
+    spacing: 6px;
+
+    padding: 8px;
+
+    background-color: @bg;
+    border: 3px;
+    border-color: @orange;
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   Individual Buttons
+   ─────────────────────────────────────────────────────────────────────── */
+
+element {
+    margin: 0;
+    padding: 0;
+
+    background-color: @bg-alt;
+
+    border: 2px;
+    border-color: @bg-alt;
+}
+
+element selected {
+    background-color: @orange;
+    border-color: @orange;
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   Button Text
+   ─────────────────────────────────────────────────────────────────────── */
+
+element-text {
+    margin: 0;
+    padding: 12px;
+
+    text-color: @fg;
+
+    background-color: @bg-alt;
+
+    vertical-align: 0.5;
+    horizontal-align: 0.5;
+}
+
+element-text selected {
+    text-color: @bg;
+    background-color: @orange;
+}
+```
+

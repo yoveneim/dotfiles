@@ -1,0 +1,159 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   Retro '82 — Rofi
+   ═══════════════════════════════════════════════════════════════════════ */
+
+* {
+    margin: 0;
+    padding: 0;
+    spacing: 0;
+
+    /* Palette */
+    bg:         #00172e;
+    bg-alt:     #1d405c;
+    fg:         #f6dcac;
+    orange:     #faa968;
+    teal:       #8cbfb8;
+    teal-dark:  #028391;
+    red:        #ea6962;
+
+    font: "JetBrainsMono Nerd Font 14";
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   Configuration
+   ─────────────────────────────────────────────────────────────────────── */
+
+configuration {
+    display-drun: "APPS";
+    display-run: "CMD";
+    display-window: "WIN";
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   Window
+   ─────────────────────────────────────────────────────────────────────── */
+
+window {
+    width: 30%;
+    border: 3px;
+    border-color: @orange;
+    background-color: @bg;
+
+    location: center;
+    orientation: vertical;
+
+    children: [
+        inputbar,
+        message,
+        listview
+    ];
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   Input
+   ─────────────────────────────────────────────────────────────────────── */
+
+inputbar {
+    background-color: @bg;
+    children: [
+        prompt,
+        entry
+    ];
+}
+
+prompt {
+    margin: 8px 0 8px 8px;
+    padding: 5px 8px;
+
+    text-color: @bg;
+    background-color: @orange;
+}
+
+entry {
+    margin: 8px;
+    padding: 5px 8px;
+
+    text-color: @fg;
+    background-color: @bg;
+
+    border: 2px;
+    border-color: @teal;
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   Application List
+   ─────────────────────────────────────────────────────────────────────── */
+
+listview {
+    lines: 8;
+    columns: 1;
+
+    spacing: 4px;
+
+    margin: 0 8px 8px 8px;
+    padding: 6px;
+
+    background-color: @bg;
+}
+
+element {
+    padding: 3px;
+    background-color: @bg;
+}
+
+element selected {
+    background-color: @orange;
+}
+
+element-text {
+    padding: 6px;
+
+    text-color: @fg;
+    background-color: transparent;
+}
+
+element-text selected {
+    text-color: @bg;
+    background-color: transparent;
+}
+
+element-icon {
+    size: 24px;
+    padding: 4px;
+
+    background-color: transparent;
+}
+
+element-icon selected {
+    background-color: transparent;
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   Message
+   ─────────────────────────────────────────────────────────────────────── */
+
+message {
+    margin: 0 8px;
+    padding: 0;
+
+    background-color: @bg;
+    text-color: @teal;
+}
+
+textbox {
+    padding: 6px;
+
+    text-color: @teal;
+    background-color: @bg;
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   Errors
+   ─────────────────────────────────────────────────────────────────────── */
+
+error-message {
+    padding: 8px;
+
+    text-color: @red;
+    background-color: @bg;
+}
